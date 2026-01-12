@@ -1,0 +1,60 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background: #000000;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #0f0f0f, #535253);
+    color: white;
+}
+
+.profile-pic-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.skill-box {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: translateY(-5px);
+    background: #0d6efd;
+    color: white;
+}
+
+footer {
+    background: #111;
+    color: #aaa;
+    padding: 15px;
+}
+
